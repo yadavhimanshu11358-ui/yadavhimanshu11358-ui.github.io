@@ -20,6 +20,24 @@
       margin: auto;
       padding: 44px 20px 70px;
     }
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .hero-text {
+      flex: 1 1 540px;
+    }
+    .avatar {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #38bdf8;
+      background: #111827;
+    }
     .badge {
       display: inline-block;
       background: #132238;
@@ -31,7 +49,7 @@
       font-weight: 600;
     }
     h1 {
-      font-size: 42px;
+      font-size: 40px;
       margin: 14px 0 8px;
       letter-spacing: -0.5px;
     }
@@ -44,7 +62,6 @@
     .summary {
       color: #cbd5e1;
       font-size: 16px;
-      max-width: 780px;
       margin: 0 0 22px;
     }
     .meta-row {
@@ -53,6 +70,7 @@
       gap: 12px;
       font-size: 14px;
       color: #e2e8f0;
+      margin-top: 20px;
     }
     .pill {
       background: #111827;
@@ -125,12 +143,17 @@
 </head>
 <body>
   <div class="container">
-    <span class="badge">SEO Executive • WordPress SEO • Digital Marketing</span>
-    <h1>Himanshu Yadav</h1>
-    <p class="role">SEO Executive | WordPress SEO | Digital Marketing</p>
-    <p class="summary">
-      Results-oriented SEO Executive with hands-on experience optimizing live business websites, including Sandser Technology Services and Managed Cyber Hub. Skilled in keyword research, on-page and local SEO, SEO content writing, WordPress (Rank Math), and Google Search Console.
-    </p>
+    <div class="hero">
+      <div class="hero-text">
+        <span class="badge">SEO Executive • WordPress SEO • Digital Marketing</span>
+        <h1>Himanshu Yadav</h1>
+        <p class="role">SEO Executive | WordPress SEO | Digital Marketing</p>
+        <p class="summary">
+          Results-oriented SEO Executive with hands-on experience optimizing live business websites, including Sandser Technology Services and Managed Cyber Hub. Skilled in keyword research, on-page and local SEO, SEO content writing, WordPress (Rank Math), and Google Search Console.
+        </p>
+      </div>
+      <img src="himanshu.jpg" alt="Himanshu Yadav" class="avatar" />
+    </div>
 
     <div class="meta-row">
       <div class="pill">Location: Uttar Pradesh, India</div>
@@ -213,3 +236,6 @@
   </div>
 </body>
 </html>
+```[cite: 4, 7]
+
+Is code ko `index.html` mein paste karke **Commit changes** dabayein, aur 1–2 minute baad `[https://yadavhimanshu11358-ui.github.io](https://yadavhimanshu11358-ui.github.io)` refresh karke check kar lein[cite: 3, 4, 7].
